@@ -2,7 +2,7 @@ Welcome to the ga26 wiki!
 
 
 Example of alignment between the assembled Efaecium chromosome and a closely related strain (GCF_001750885.1)
-<img width="2508" height="966" alt="act" src="https://github.com/user-attachments/assets/f64fd37b-342e-4b9e-a3e1-17a4beab5bb6" />
+<img width="1908" height="966" alt="act" src="https://github.com/user-attachments/assets/f64fd37b-342e-4b9e-a3e1-17a4beab5bb6" />
 
 
 Example of a Mummerplot:
